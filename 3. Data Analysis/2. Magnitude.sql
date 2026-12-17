@@ -32,7 +32,7 @@
 	WHERE Customer_ID IS NOT NULL
 	GROUP BY Country
 	ORDER BY TotalCustomers DESC
---Tranactions
+----Transactions
 	--Total Transactions by Customer
 	SELECT 
 	Customer_ID,
