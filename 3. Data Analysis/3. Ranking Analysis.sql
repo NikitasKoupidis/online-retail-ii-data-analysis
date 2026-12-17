@@ -1,6 +1,4 @@
 --Ranking analysis
-SELECT *
-FROM dbo.online_retail_cleaned
 --Customers
 	--Top customers by Sales
 	SELECT 
