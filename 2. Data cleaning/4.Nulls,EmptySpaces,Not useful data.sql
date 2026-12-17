@@ -7,7 +7,7 @@
 		DELETE
 		FROM dbo.online_retail_cleaned
 		WHERE Description IS NULL
-		--Cheking Dataset
+		--Checking Dataset
 		SELECT COUNT(*)
 		FROM dbo.online_retail_cleaned
 	--Exploring lower case descriptions
@@ -15,11 +15,11 @@
 			FROM dbo.online_retail_cleaned
 			WHERE Description COLLATE Latin1_General_CS_AS = LOWER(Description)
 			ORDER BY Description
-				--Deleting all 'non-standart transactions' based on description
+				--Deleting all 'non-standard transactions' based on description
 				DELETE
 				FROM dbo.online_retail_cleaned
 				WHERE Description COLLATE Latin1_General_CS_AS = LOWER(Description)
-				--Cheking dataset
+				--Checking dataset
 				SELECT COUNT(*)
 				FROM dbo.online_retail_cleaned
 	--Exploring mixed case descriptions
@@ -69,7 +69,7 @@
 			SELECT *
 			FROM dbo.online_retail_cleaned
 			WHERE Customer_ID IS NULL AND UnitPrice=0
-			--NULL Customers with negative quanity
+			--NULL Customers with negative quantity
 			SELECT *
 			FROM dbo.online_retail_cleaned
 			WHERE Customer_ID IS NULL AND Quantity<0
@@ -87,7 +87,7 @@
 			FROM dbo.online_retail_cleaned
 			WHERE StockCode LIKE '%[a-z]%' AND Quantity<0
 			ORDER BY StockCode
-			--Sapmples
+			--Samples
 			SELECT *
 			FROM dbo.online_retail_cleaned
 			WHERE StockCode='S' 
