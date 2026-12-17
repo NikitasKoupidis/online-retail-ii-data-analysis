@@ -41,7 +41,7 @@ SELECT
 Invoice,
 SUM(Quantity * UnitPrice) AS TotalOrderValue
 FROM dbo.online_retail_cleaned
-WHERE Invoice NOT LIKE 'C%' AND UnitPrice > 0
+WHERE Invoice NOT LIKE 'C%' 
 GROUP BY Invoice
 )t
 --Unique Customers 
