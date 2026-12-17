@@ -25,6 +25,6 @@
 	)t
 	WHERE Customer_Segmentation IS NOT NULL
 	GROUP BY Customer_Segmentation
---
+
 	
 
