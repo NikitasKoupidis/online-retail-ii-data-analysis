@@ -1,6 +1,4 @@
 --Measures
-SELECT *
-FROM dbo.online_retail_cleaned;
 --Sales
 	WITH CTE_GrossSales AS
 	--Gross Sales	
