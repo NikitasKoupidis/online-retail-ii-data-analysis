@@ -288,7 +288,7 @@ Online-Retail-II-Data-Analysis/
 │   └── 4. Validity Checks.sql
 │
 ├── 2. Data cleaning/
-│   ├── 1. Create seperate table.sql
+│   ├── 1. Create separate table.sql
 │   ├── 2. Deleting Duplicates.sql
 │   ├── 3. STANDARDIZING DATA.sql
 │   ├── 4.Nulls,EmptySpaces,Not useful data.sql
