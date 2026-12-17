@@ -1,4 +1,4 @@
---SEPERATE RAW DATA FROM CLEANED
+--SEPARATE RAW DATA FROM CLEANED
 SELECT * 
 INTO dbo.online_retail_cleaned
 FROM dbo.online_retail
