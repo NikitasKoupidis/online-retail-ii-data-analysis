@@ -1,6 +1,4 @@
 --PERFORMANCE ANALYSIS
-SELECT *
-FROM dbo.online_retail_cleaned
 --Dataset Time Range
 SELECT
 MIN(InvoiceDate) FirstRowDate,
