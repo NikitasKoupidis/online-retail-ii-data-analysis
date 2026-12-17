@@ -1,6 +1,4 @@
 --STANDARDIZING DATA
-SELECT *
-FROM dbo.online_retail_cleaned
 --Checking Description Collumn
 	SELECT  Description,StockCode
 	FROM dbo.online_retail_cleaned
