@@ -1,6 +1,4 @@
 --HANDLING NULLS,EMPTY ENTRIES,AND NOT USEFUL DATA FOR ANALYSIS
-SELECT *
-FROM dbo.online_retail_cleaned
 	--Exploring Nulls descriptions
 		SELECT *
 		FROM dbo.online_retail_cleaned
