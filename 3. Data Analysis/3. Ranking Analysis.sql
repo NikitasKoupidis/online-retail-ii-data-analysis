@@ -32,8 +32,8 @@
 	FROM dbo.online_retail_cleaned
 	WHERE UnitPrice!=0
 	GROUP BY Stockcode,Description
---Countrys
-	--Top Countrys by Net Sales
+--Countries
+	--Top Countries by Net Sales
 	SELECT
 	Country,
 	SUM(Quantity*UnitPrice) AS NetSales,
@@ -41,7 +41,7 @@
 	FROM dbo.online_retail_cleaned
 	WHERE Country!='Unspecified'
 	GROUP BY Country
-	--Top Countrys by Net Items Sold
+	--Top Countries by Net Items Sold
 	SELECT 
 	Country,
 	SUM(Quantity) AS ItemsSold,
