@@ -1,6 +1,4 @@
 --Magnitude
-SELECT *
-FROM dbo.online_retail_cleaned
 --Sales
 	--Total Sales by Customer
 	SELECT 
