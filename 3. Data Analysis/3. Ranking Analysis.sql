@@ -5,7 +5,7 @@ FROM dbo.online_retail_cleaned
 	--Top customers by Sales
 	SELECT 
 	Customer_ID,
-	SUM(Quantity*UnitPrice) AS NetSales,
+	SUM(Quantity*UnitPrice) AS GrossSales,
 	ROW_NUMBER() OVER(ORDER BY SUM(Quantity*UnitPrice) DESC) CustomerRanking
 	FROM dbo.online_retail_cleaned
 	WHERE Customer_ID IS NOT NULL AND Invoice NOT LIKE 'C%'
